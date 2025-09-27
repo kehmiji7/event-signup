@@ -1,0 +1,58 @@
+/*HEADER*/
+header{
+    background-image: url(./assets/zhangzui-Pf23Y30hD68-unsplash.jpg);
+    background-color: rgb(169, 187, 141);
+    background-position: 10vh
+
+
+}
+/*LOGO*/
+logo{
+
+}
+
+body{
+    background-color: rgb(169, 187, 141);
+    background-position: 
+
+}
+
+h1{
+    font: 30 px;
+    border: none;
+
+}
+/*PARAGRAPH*/
+paragraph{
+    font-style: roboto;
+    font-size: large;
+}
+
+/*H6*/
+h6{
+    font: 40 px; 
+}
+
+/*MAIN*/
+main{
+background-color: rgb(169, 187, 141);
+padding-left: 10px; 
+height: 30%;
+
+}
+
+
+/*SIGN UP*/
+div{
+    height: 50px;
+
+
+}
+
+button-hover{
+   opacity: 10px; 
+   cursor: pointer;
+}
+
+
+/*footer*/
